@@ -5,7 +5,7 @@ from fastapi import UploadFile, File, HTTPException
 # 모듈째 가져와 inference.predict_video() 로 부른다 (이름이 서로 덮어쓰지 않게)
 import inference
 
-app = FastAPI(title="Team3 Vision Action AI")
+app = FastAPI(title="Vision Action AI")
 
 
 @app.get("/health")
