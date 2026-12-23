@@ -1,4 +1,4 @@
-# team3-vision_action_platform
+# vision_action_platform
 
 ## 진행 상황
 
